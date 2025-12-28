@@ -1,0 +1,111 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(120deg, #111, #1a1a1a);
+  color: #fff;
+}
+
+header {
+  background: linear-gradient(90deg, #ff6ec4, #7873f5);
+  padding: 2rem;
+  text-align: center;
+  position: relative;
+}
+
+.top-nav {
+  position: absolute;
+  top: 1.5rem;
+  right: 2rem;
+}
+
+.top-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+
+.top-nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #ff6ec4, #7873f5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Анимация навигационных кнопок */
+.top-nav a:hover {
+  transform: scale(1.15) rotate(-2deg);
+}
+
+.top-nav a:active {
+  transform: scale(0.95);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+.memes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.meme-card {
+  background: #222;
+  padding: 1rem;
+  border-radius: 20px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.meme-card:hover {
+  transform: translateY(-10px);
+}
+
+.meme-btn {
+  margin-top: 1rem;
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #ff6ec4, #7873f5);
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Анимация для кнопок мемов */
+.meme-btn:hover {
+  transform: scale(1.15) rotate(-2deg);
+}
+
+.meme-btn:active {
+  transform: scale(0.95);
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+
+.info-section {
+  margin: 2rem;
+  padding: 2rem;
+  background: #1c1c1c;
+  border-radius: 20px;
+  text-align: center;
+}
+
+footer {
+  padding: 1rem;
+  text-align: center;
+  color: #aaa;
+}
+
+@media (max-width: 600px) {
+  .top-nav ul {
+    flex-direction: column;
+  }
+}
